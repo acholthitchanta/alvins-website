@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+
+<html lang="en">
+
+    <head>
+        <title>Alvin Ho</title>
+        <meta charset="UTF-8">
+        <meta name="description" content="Alvin's Portfolio Website">
+        <meta name="keywords" content="Alvin Ho, Alvin's Portfolio">
+        <meta name="author" content="Arissa Cholthitchanta">
+        <meta name="viewport"  content="width=device-width, initial-scale=1">
+        <link href="styles.css" rel="stylesheet">
+        <link rel="icon" type="image/x-icon" href="Icons8/website logo.svg">
+
+
+
+    </head>
+    
+
+    <body>
+
+        <section id="loading-screen">
+            <div id="loading"></div>
+            <p>loading content..</p>
+        </section>
+
+
+        <div class="scroll-watcher"></div>
+        <div id="nav-sentinel" style="height: 1px;"></div>
+
+        <nav>
+            <a id="logo">Alvin Ho</a>
+            <ul>
+                <li class="hideOnMobile"><a href="#about-me">About Me</a></li>
+                <li class="hideOnMobile"><a href="#skills">Skills</a></li>
+                <li class="hideOnMobile"><a href="#portfolio">Portfolio</a></a></li>
+                <li class="hideOnMobile"><a href="#contact">Contact</a></li>
+                <li class="menu-button" onclick=showSideBar()><img id="open" src="Icons8/open.svg" height="30"></li>
+
+            </ul>
+
+            <ul class="sidebar">
+                <li onclick="hideSideBar()"><img id="close" src="Icons8/close.svg"></li>
+                <li><a href="#about-me">About me</a></li>
+                <li><a href="#skills">Skills</a></li>
+                <li><a href="#gallery">Gallery</a></a></li>
+                <li><a href="#contact">Contact me</a></li>
+                <li></li>
+            </ul>
+            <div class="sidebar-overlay"></div>
+        </nav>
+
+        <section class="landing">
+        </section>
+        
+
+        
+    <script src="script.js"></script>
+
+    </body>
+
+</html>
