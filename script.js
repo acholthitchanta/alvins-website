@@ -5,6 +5,19 @@ document.addEventListener('DOMContentLoaded', () => {
     }
 
     document.body.style.overflow = 'hidden';
+
+    const gallery = document.querySelector(".gallery");
+  const imageCount = 14;
+
+  if (gallery){
+    for (let i = 1; i <= imageCount; i++) {
+        const img = document.createElement("img");
+        img.className = "photograph";
+        img.src = `/images/pic${i}.jpeg`;
+        gallery.appendChild(img);
+    }
+  }
+
 });
 
 function showSideBar() {
@@ -19,34 +32,6 @@ function hideSideBar() {
     document.body.classList.remove('sidebar-open');
 }
 
-document.addEventListener('scroll', () => {
-    const row1 = document.querySelector('#row1');
-    const row2 = document.querySelector('#row2');
-    const skills = document.querySelector('#skills');
-    const contact = document.querySelector('#contact');
-    const contactRect = contact.getBoundingClientRect();
-    const gallery = document.querySelector('#gallery');
-    const galleryRect = gallery.getBoundingClientRect();
-    const row1Rect = row1.getBoundingClientRect();
-    const maxTranslate = 0.5*row1Rect.width;
-
-    if (galleryRect.top < window.innerHeight && galleryRect.bottom > 0) {
-       const scrollY = window.scrollY;
-        const skillsTop = skills.offsetTop;
-        const contactBottom = contact.offsetTop + contactRect.height;
-        const scrollRange = contactBottom - skillsTop;
-        const scrollProgress = Math.max(0, Math.min(1, (scrollY - skillsTop) / scrollRange));
-
-        const translateX1 = maxTranslate * scrollProgress;
-        row1.style.transform = `translateX(-${translateX1}px)`;
-        row2.style.transform = `translateX(calc(-100% + 100vw + ${translateX1}px))`;
-    } else {
-        row1.style.transform = 'translateX(0)';
-        row2.style.transform = 'translateX(calc(-100% + 100vw))';
-
-    }
-});
-
 window.addEventListener('load', () => {
     const loadingScreen = document.querySelector('#loading-screen');
     const contentContainer = document.querySelector('body > :not(#loading-screen)');
@@ -59,11 +44,6 @@ window.addEventListener('load', () => {
             const intro = document.querySelector('.intro');
             if (intro) {
                 intro.classList.add('intro-slide-in');
-            }
-
-            const animatedText = document.querySelector('.animated-text span');
-            if (animatedText) {
-                animatedText.classList.add('typing-start');
             }
         }, 500);
     }

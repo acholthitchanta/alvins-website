@@ -1,0 +1,14 @@
+.gallery {
+    margin: auto;
+    width: 90%;
+    column-count: 3;
+    column-gap: 20px;
+}
+
+
+.photograph {
+    width: 100%;
+    margin-bottom: 20px;
+    break-inside: avoid;
+    display: block;
+}

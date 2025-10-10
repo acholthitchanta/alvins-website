@@ -1,9 +1,9 @@
+@import url('config.css');
+
+
 
 @media (max-width: 800px) {
 
-    h2:not(.intro h2), p:not(.intro p):not(#contact p){
-    text-align: center;
-    }
 
   .menu-button{
     display: flex !important;
@@ -12,11 +12,6 @@
 
   .hideOnMobile{
     display: none;
-  }
-
-  .skills-logos img{
-    max-width: 100px;
-    max-height: 100px;
   }
 
 nav{
@@ -29,9 +24,7 @@ nav{
 
 @media(max-width: 500px){
   
-  body{
-    overflow-x: hidden;
-  }
+
     .sidebar{
         width: 100%;
         background-color: white;
@@ -52,8 +45,14 @@ nav{
     }
 }
 
+h2{
+    font-family: 'Lato', 'sans-serif';
+}
 
-
+.section-title{
+    font-size: min(8vw, 4rem);
+    margin: 2rem 5rem;
+}
 
 #open, #close{
     height: 30px;

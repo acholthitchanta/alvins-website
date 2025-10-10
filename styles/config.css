@@ -10,6 +10,16 @@
 }
 
 
+@font-face{
+    font-family: "Poppins";
+    src: url(fonts/Poppins-Regular.ttf);
+}
+
+@font-face{
+    font-family: "Lato";
+    src: url(fonts/Lato-Black.woff);
+} 
+
 #loading {
     border: 16px solid #f3f3f3;
     border-top: 16px solid var(--main-color);
@@ -67,15 +77,6 @@ html{
 }
 
 
-@font-face{
-    font-family: "Poppins";
-    src: url(fonts/Poppins-Regular.ttf);
-}
-
-@font-face{
-    font-family: "Montserrat";
-    src: url(fonts/Montserrat-Regular.ttf);
-}
 
 
 .slide-in-animation{
