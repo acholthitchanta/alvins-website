@@ -18,8 +18,9 @@
         position: sticky !important;
     }
 
-
-
+    .box{
+        top: 50% !important;
+    }
 }
 
 @media(max-width: 500px){
