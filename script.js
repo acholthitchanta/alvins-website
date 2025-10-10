@@ -13,7 +13,7 @@ document.addEventListener('DOMContentLoaded', () => {
     for (let i = 1; i <= imageCount; i++) {
         const img = document.createElement("img");
         img.className = "photograph";
-        img.src = `/images/pic${i}.jpeg`;
+        img.src = `images/pic${i}.jpeg`;
         gallery.appendChild(img);
     }
   }
