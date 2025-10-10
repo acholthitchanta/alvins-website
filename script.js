@@ -41,10 +41,6 @@ window.addEventListener('load', () => {
             loadingScreen.style.display = 'none';
             contentContainer.style.display = 'block';
             document.body.style.overflowY = 'auto';
-            const intro = document.querySelector('.intro');
-            if (intro) {
-                intro.classList.add('intro-slide-in');
-            }
         }, 500);
     }
 
