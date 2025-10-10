@@ -1,8 +1,6 @@
-.image-container {
-  position: relative;
-  display: inline-block; /* ensures container fits the image */
+.landing{
+    position: relative;
 }
-
 #landing-pic {
   width: 110vw;
   margin: 0;
@@ -11,7 +9,7 @@
 
 .box {
   position: absolute;
-  top: max(250px, 60%);
+  top: max(150px,45%);
   right: 20px;
   padding: 10px;
   color: white;

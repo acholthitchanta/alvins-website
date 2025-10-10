@@ -107,3 +107,7 @@ body.sidebar-open {
 .sidebar a{
     width: 100%;
 }
+
+.menu-button{
+    display: none;
+}
