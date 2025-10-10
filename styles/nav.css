@@ -1,3 +1,4 @@
+
 nav{
     height: 5rem;
     position: fixed;
@@ -12,8 +13,15 @@ nav{
     backdrop-filter: blur(10px);
     padding: 0 2rem;
     z-index: 3;
+    transition: background-color 0.5s ease;
+
 }
 
+nav:hover{
+    background-color: rgba(247, 243, 222, 1);
+    transition: background-color 0.5s ease;
+
+}
 
 
 li{
@@ -37,12 +45,12 @@ nav li a{
 }
 
 nav li a{
-    transition: color 0.5s ease;
+    transition: color 0.5s ease, background-color 0.5s ease;
 }
 
 nav li a:hover{
     color: var(--main-color);
-    background-color: black;
+    background-color: var(--bg-color);
 }
 
 

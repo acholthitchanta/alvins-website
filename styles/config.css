@@ -19,7 +19,6 @@
     font-family: "Lato";
     src: url(fonts/Lato-Black.woff);
 } 
-
 #loading {
     border: 16px solid #f3f3f3;
     border-top: 16px solid var(--main-color);
@@ -62,8 +61,8 @@
 *{
     font-size: 18px;
     font-family: "Montserrat", sans-serif;
-    --main-color: #5f737c;
-    --main-lighter: #d3dcdf;
+    --main-color: rgb(255, 251, 234);
+    --bg-color: rgb(12, 16, 24);
     --main-darker: #2b4357;
     box-sizing: border-box;
     margin: 0;
