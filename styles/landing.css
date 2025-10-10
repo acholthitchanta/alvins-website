@@ -9,7 +9,7 @@
 
 .box {
   position: absolute;
-  top: max(150px,40%);
+  top: max(160px,40%);
   right: 20px;
   padding: 10px;
   display: flex;
