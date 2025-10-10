@@ -1,5 +1,4 @@
-@import url('config.css');
-
+@import url('config-css');
 
 
 @media (max-width: 800px) {
@@ -43,10 +42,6 @@ nav{
         position: sticky;
         justify-content: flex-end !important;
     }
-}
-
-h2{
-    font-family: 'Lato', 'sans-serif';
 }
 
 .section-title{

@@ -11,10 +11,29 @@
 
 
 @font-face{
-    font-family: "Lato";
-    src: url(fonts/Lato-Black.woff);
+    font-family: "Montserrat";
+    src: url(/fonts/Montserrat-Regular.woff);
 } 
-#loading {
+
+
+@font-face{
+    font-family: "Lato";
+    src: url(/fonts/Lato-Black.woff);
+} 
+
+@font-face{
+    font-family: "Poppins";
+    src: url(/fonts/Poppins-Regular.woff);
+    font-weight: normal;
+} 
+
+@font-face{
+    font-family: "Poppins";
+    src: url(/fonts/Poppins-Bold.woff);
+    font-weight: bold;
+} 
+
+.loading {
     border: 16px solid #f3f3f3;
     border-top: 16px solid var(--main-color);
     border-radius: 50%;
@@ -55,7 +74,7 @@
 
 *{
     font-size: 18px;
-    font-family: "Montserrat", sans-serif;
+    font-family: "Montserrat", Helvetica, sans-serif;
     --main-color: rgb(255, 251, 234);
     --bg-color: rgb(12, 16, 24);
     --main-darker: #2b4357;
@@ -64,6 +83,13 @@
     padding: 0;
 
 }
+
+h1, .section-title{
+    font-family: "Poppins", Arial, Helvetica, sans-serif;
+    font-weight: bold;
+}
+
+
 
 
 html{

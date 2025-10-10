@@ -9,17 +9,24 @@
 
 .box {
   position: absolute;
-  top: max(150px,45%);
+  top: max(150px,40%);
   right: 20px;
   padding: 10px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
   color: white;
   background-color: black;
 }
 
 .box h1{
-    font-size: max(2rem, 5.5vw);
+  margin: -1vw 0;
+    font-size: max(2.3rem, 5.8vw);
+    text-align: center;
+    width: max-content;
 }
 
 .box h2{
-    font-size: max(1rem, 2vw);
+
+    font-size: max(0.8rem, 2vw);
 }
