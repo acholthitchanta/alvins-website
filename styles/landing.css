@@ -1,0 +1,27 @@
+.image-container {
+  position: relative;
+  display: inline-block; /* ensures container fits the image */
+}
+
+#landing-pic {
+  width: 110vw;
+  margin: 0;
+  display: block; /* removes unwanted bottom whitespace */
+}
+
+.box {
+  position: absolute;
+  top: max(250px, 60%);
+  right: 20px;
+  padding: 10px;
+  color: white;
+  background-color: black;
+}
+
+.box h1{
+    font-size: max(2rem, 5.5vw);
+}
+
+.box h2{
+    font-size: max(1rem, 2vw);
+}

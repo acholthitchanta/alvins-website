@@ -9,8 +9,10 @@
         <meta name="keywords" content="Alvin Ho, Alvin's Portfolio">
         <meta name="author" content="Arissa Cholthitchanta">
         <meta name="viewport"  content="width=device-width, initial-scale=1">
-        <link href="styles.css" rel="stylesheet">
-        <link rel="icon" type="image/x-icon" href="Icons8/website logo.svg">
+        <link href="styles/index.css" rel="stylesheet">
+        <link href="styles/landing.css" rel="stylesheet">
+        <link href="styles/nav.css" rel="stylesheet">
+        <link rel="icon" type="image/x-icon" href="images/website logo.svg">
 
 
 
@@ -31,16 +33,16 @@
         <nav>
             <a id="logo">Alvin Ho</a>
             <ul>
-                <li class="hideOnMobile"><a href="#about-me">About Me</a></li>
-                <li class="hideOnMobile"><a href="#skills">Skills</a></li>
-                <li class="hideOnMobile"><a href="#portfolio">Portfolio</a></a></li>
-                <li class="hideOnMobile"><a href="#contact">Contact</a></li>
-                <li class="menu-button" onclick=showSideBar()><img id="open" src="Icons8/open.svg" height="30"></li>
+                <li class="hideOnMobile"><a href="#about-me">ABOUT ME</a></li>
+                <li class="hideOnMobile"><a href="#skills">SKILLS</a></li>
+                <li class="hideOnMobile"><a href="#portfolio">PORTFOLIO</a></a></li>
+                <li class="hideOnMobile"><a href="#contact">CONTACT</a></li>
+                <li class="menu-button" onclick=showSideBar()><img id="open" src="images/open.svg" height="30"></li>
 
             </ul>
 
             <ul class="sidebar">
-                <li onclick="hideSideBar()"><img id="close" src="Icons8/close.svg"></li>
+                <li onclick="hideSideBar()"><img id="close" src="images/close.svg"></li>
                 <li><a href="#about-me">About me</a></li>
                 <li><a href="#skills">Skills</a></li>
                 <li><a href="#gallery">Gallery</a></a></li>
@@ -51,6 +53,11 @@
         </nav>
 
         <section class="landing">
+            <img id="landing-pic" src="/images/alvin.png" alt="" />
+            <div class="box">
+                <h1>ALVIN HO</h1>
+                <h2>Photographer & Filmmaker</h2>
+            </div>
         </section>
         
 

@@ -1,0 +1,109 @@
+nav{
+    height: 5rem;
+    display: flex;
+    top: 0;
+    align-items: center;
+    justify-content: space-between;
+    gap: 50px;
+    width: 100%;
+    margin: 0;
+    background-color: rgba(255, 255, 255, 0.8);
+    backdrop-filter: blur(10px);
+    padding: 0 2rem;
+    z-index: 3;
+}
+
+
+
+li{
+    text-decoration: none;
+    margin: 0;
+    font-size: 1.5rem;
+    padding: 0.5rem;
+}
+
+nav li{
+    list-style: none;
+}
+
+nav li a{
+    text-decoration: none;
+    color: black;
+    list-style: none;
+    margin: 0;
+    font-size: 1.5rem;
+    padding: 0.5rem;
+}
+
+nav li a{
+    transition: color 0.5s ease;
+}
+
+nav li a:hover{
+    color: var(--main-color);
+}
+
+
+nav > ul {
+  display: flex;
+  list-style-type: none;
+  gap: 20px;
+  margin: 0; 
+  padding: 0;
+
+}
+
+.sidebar{
+    position: fixed;
+    overflow: hidden;
+    top: 0;
+    right: 0;
+    background-color:white;
+    z-index: 1000;
+    width: 250px;
+    height: 100vh;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: flex-start;
+    padding: 0.8rem 0;
+    transform: translateX(100%);
+    transition: transform 0.3s ease-in-out;
+
+}
+
+.sidebar-overlay {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    z-index: 998; /* Below sidebar (z-index: 999) but above other content */
+    opacity: 0;
+    visibility: hidden;
+    transition: opacity 0.3s ease-in-out, visibility 0.3s ease-in-out;
+}
+
+.sidebar.open + .sidebar-overlay {
+    opacity: 1;
+    visibility: visible;
+}
+
+.sidebar.open{
+    transform: translateX(0);
+    box-shadow: 0 0 15px black;
+
+}
+
+body.sidebar-open {
+    overflow: hidden;
+}
+
+.sidebar li{
+    width: 100%;
+    padding: 0.5rem 2rem;
+}
+
+.sidebar a{
+    width: 100%;
+}
