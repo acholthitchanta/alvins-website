@@ -13,9 +13,10 @@
     display: none;
   }
 
-nav{
-    padding: 0 1rem !important;
-}
+    nav{
+        padding: 0 1rem !important;
+        position: sticky !important;
+    }
 
 
 
