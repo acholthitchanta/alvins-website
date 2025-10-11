@@ -9,22 +9,23 @@ nav{
     gap: 50px;
     width: 100%;
     margin: 0;
-    background-color: var(--main-color);
-    opacity: 50%;
+    background-color: rgba(255, 251, 234,0.7);
     backdrop-filter: blur(10px);
     padding: 0 2rem;
     z-index: 3;
-    transition: opacity 0.5s ease;
+    transition: background-color 0.5s ease;
 
 }
 
 nav:hover{
-    opacity: 1;
-    transition: opacity 0.5s ease;
+    background-color: rgba(255, 251, 234,1);
+    transition: background-color 0.5s ease;
 
 }
 
-
+#logo{
+    margin-top: 0.2rem;
+}
 li{
     text-decoration: none;
     margin: 0;

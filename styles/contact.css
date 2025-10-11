@@ -1,12 +1,58 @@
 #contact a {
     color: var(--main-color);
+    font-size: max(1.5vw, 1rem);
 }
 #contact{
-    align-items: center;
+    align-items: flex-end;
     margin-top: 5rem;
     padding: 2rem;
     flex-direction: row-reverse;
     justify-content: space-between;
     background-color: var(--main-darker);
     color: var(--main-color);
+}
+
+
+
+#instagram, #mail{
+filter: brightness(0) saturate(100%) invert(96%) sepia(30%) saturate(601%) hue-rotate(299deg) brightness(105%) contrast(108%);
+    width: 30px;
+}
+
+
+.logos{
+    margin-bottom: 0.5rem;
+    display: flex;
+    flex-direction: row;
+    gap: 20px;
+}
+
+@media (max-width:767px){
+    #contact{
+        align-items: center;
+    }
+    .mid{
+        width: 150px;
+        text-align: center;
+    }
+
+    #contact .section-title{
+        font-size: 1.7rem;
+        margin: 0 !important;
+    }
+    #contact .text{
+        margin-left: 0;
+    }
+
+    #developed{
+        font-size: 0.8rem;
+    }
+
+}
+
+@media (max-width:600px){
+    #contact{
+        justify-content: center;
+    }
+
 }
