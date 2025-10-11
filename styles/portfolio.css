@@ -13,3 +13,8 @@
     break-inside: avoid;
     display: block;
 }
+@media(max-width: 500px){
+    .gallery{
+        column-count: 2;
+    }
+}
