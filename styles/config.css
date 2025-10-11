@@ -12,24 +12,24 @@
 
 @font-face{
     font-family: "Montserrat";
-    src: url(/fonts/Montserrat-Regular.woff) format('woff');
+    src: url(fonts/Montserrat-Regular.woff) format('woff');
 } 
 
 
 @font-face{
     font-family: "Lato";
-    src: url(/fonts/Lato-Black.woff) format('woff');
+    src: url(fonts/Lato-Black.woff) format('woff');
 } 
 
 @font-face{
     font-family: "Poppins";
-    src: url(/fonts/Poppins-Regular.woff)format('woff');
+    src: url(fonts/Poppins-Regular.woff)format('woff');
     font-weight: normal;
 } 
 
 @font-face{
     font-family: "Poppins";
-    src: url(/fonts/Poppins-Bold.woff)format('woff');
+    src: url(fonts/Poppins-Bold.woff)format('woff');
     font-weight: bold;
 } 
 
