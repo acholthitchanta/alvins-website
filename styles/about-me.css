@@ -2,6 +2,10 @@
     padding: 0 2rem;
 }
 
+#about-me > *{
+    opacity: 0;
+}
+
 .flex{
     display: flex;
     flex-wrap: wrap;

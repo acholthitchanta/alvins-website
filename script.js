@@ -48,7 +48,7 @@ window.addEventListener('load', () => {
 });
 
 const scrollElements = document.querySelectorAll(
-    ' #about-me > *, .gallery, #contact > *:not(#social-media), #social-media'
+    ' #about-me > *, .gallery, #skills > *, #contact > *:not(#social-media), #social-media'
 );
 
 const elementInView= (el, scrollOffset = 20) =>{
@@ -67,6 +67,7 @@ const handleScrollAnimation = () => {
     scrollElements.forEach((el) => {
         if (elementInView(el,20)){
             if (el.matches('#about-me > *')) displayScrollElement(el, "shift-right");
+            if (el.matches('#skills > *')) displayScrollElement(el, "shift-left");
             else if (el.matches('.gallery')){
                 const logoSlider = document.querySelectorAll('.photograph');
                 logoSlider.forEach((logo, i) => {

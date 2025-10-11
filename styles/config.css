@@ -144,7 +144,7 @@ html{
 @keyframes shift-left{
     from{
         opacity: 0;
-        transform: translateX(200px);
+        transform: translateX(100px);
     }
     to{
         opacity: 1;
