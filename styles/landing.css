@@ -9,7 +9,7 @@
 
 .box {
   position: absolute;
-  top: max(160px,40%);
+  top: max(140px,40%);
   right: 20px;
   padding: 10px;
   display: flex;
@@ -20,13 +20,13 @@
 }
 
 .box h1{
-  margin: -1vw 0;
-    font-size: max(2.3rem, 5.8vw);
+    margin: -1vw 0;
+    font-size: max(2rem, 5.8vw);
     text-align: center;
     width: max-content;
 }
 
 .box h2{
 
-    font-size: max(0.8rem, 2vw);
+    font-size: max(0.7rem, 2vw);
 }
