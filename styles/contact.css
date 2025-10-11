@@ -1,0 +1,12 @@
+#contact a {
+    color: var(--main-color);
+}
+#contact{
+    align-items: center;
+    margin-top: 5rem;
+    padding: 2rem;
+    flex-direction: row-reverse;
+    justify-content: space-between;
+    background-color: var(--main-darker);
+    color: var(--main-color);
+}

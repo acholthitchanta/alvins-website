@@ -7,7 +7,7 @@ document.addEventListener('DOMContentLoaded', () => {
     document.body.style.overflow = 'hidden';
 
     const gallery = document.querySelector(".gallery");
-  const imageCount = 14;
+  const imageCount = 15;
 
   if (gallery){
     for (let i = 1; i <= imageCount; i++) {
@@ -48,7 +48,7 @@ window.addEventListener('load', () => {
 });
 
 const scrollElements = document.querySelectorAll(
-    ' #about-me > *, #main-pic, #skills > *, #gallery h2, #contact > *:not(#social-media), #social-media'
+    ' #about-me > *, .gallery, #contact > *:not(#social-media), #social-media'
 );
 
 const elementInView= (el, scrollOffset = 20) =>{
@@ -66,8 +66,16 @@ const displayScrollElement = (element, animation) => {
 const handleScrollAnimation = () => {
     scrollElements.forEach((el) => {
         if (elementInView(el,20)){
-            if (el.matches('#about-me > *') || el.matches('#gallery') ) displayScrollElement(el, "shift-right");
-            else if (el.matches('#skills > *')) displayScrollElement(el, "shift-left");
+            if (el.matches('#about-me > *')) displayScrollElement(el, "shift-right");
+            else if (el.matches('.gallery')){
+                const logoSlider = document.querySelectorAll('.photograph');
+                logoSlider.forEach((logo, i) => {
+                    setTimeout(() => {
+                        displayScrollElement(logo, "shift-up");
+                        logo.style.opacity = '1';
+                    }, i * 100); 
+                });
+            }
             else if (el.matches('#contact > *')) displayScrollElement(el, "shift-up");
             el.style.opacity = '1';
         }

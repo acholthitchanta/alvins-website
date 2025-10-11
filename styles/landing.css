@@ -1,5 +1,6 @@
 .landing{
-    position: relative;
+  position: relative;
+  margin: auto;
 }
 #landing-pic {
   width: 110vw;
@@ -29,4 +30,24 @@
 .box h2{
 
     font-size: max(0.7rem, 2vw);
+}
+
+@media (max-width: 500px){
+  .box{
+    position: relative;
+    width: 110vw;
+    margin-bottom: 2rem;
+  }
+  .box h1{
+    font-size: 20vw;
+    margin-top: -0.5rem;
+  }
+  .box h2{
+    font-size: 7vw;
+    margin-bottom: 0.5rem;
+  }
+
+  .divider{
+    display: none;
+  }
 }

@@ -5,12 +5,21 @@
     column-gap: 20px;
 }
 
+#portfolio .section-title{
+    margin: 2rem 5rem;
+}
+
 .photograph {
+    opacity: 0;
     height: auto;
     width: 100%;
     margin-bottom: 20px;
     break-inside: avoid;
     display: block;
+}
+
+p{
+    margin-bottom: 1rem;
 }
 @media(max-width: 500px){
     .gallery{

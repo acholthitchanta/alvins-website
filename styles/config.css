@@ -84,12 +84,26 @@
 
 }
 
+
+p{
+    font-size: max(1.5vw, 1rem);
+}
+
+body{
+    background-color: var(--main-color);
+}
+
 h1, .section-title{
     font-family: "Poppins", Arial, Helvetica, sans-serif;
     font-weight: bold;
 }
 
-
+.divider{
+    background-color: var(--main-darker);
+    height: 100px;
+    width: 100%;
+    margin-bottom: 2rem;
+}
 
 
 html{
@@ -117,7 +131,7 @@ html{
 @keyframes shift-right{
     from{
         opacity: 0;
-        transform: translateX(-200px);
+        transform: translateX(-100px);
     }
 
     to{
