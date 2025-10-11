@@ -25,4 +25,7 @@ p{
     .gallery{
         column-count: 2;
     }
+    #portfolio .section-title{
+        text-align: center;
+    }
 }
