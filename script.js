@@ -48,7 +48,7 @@ window.addEventListener('load', () => {
 });
 
 const scrollElements = document.querySelectorAll(
-    ' #about-me > *, .gallery, #skills > *, #contact > *:not(#social-media), #social-media'
+    ' #about-me, .gallery, #skills, #contact > *:not(#social-media), #social-media'
 );
 
 const elementInView= (el, scrollOffset = 20) =>{
@@ -66,13 +66,29 @@ const displayScrollElement = (element, animation) => {
 const handleScrollAnimation = () => {
     scrollElements.forEach((el) => {
         if (elementInView(el,20)){
-            if (el.matches('#about-me > *')) displayScrollElement(el, "shift-right");
-            if (el.matches('#skills > *')) displayScrollElement(el, "shift-left");
+            if (el.matches('#about-me')){
+            const logoSlider = document.querySelectorAll('.animate');
+                logoSlider.forEach((logo, i) => {
+                    setTimeout(() => {
+                        displayScrollElement(logo, "shift-left");
+                        logo.style.opacity = '1';
+                    }, i * 150); 
+            });
+            }
+            if (el.matches('#skills')) {
+                const logoSlider = document.querySelectorAll('.skill');
+                logoSlider.forEach((logo, i) => {
+                    setTimeout(() => {
+                        displayScrollElement(logo, "shift-up");
+                        logo.style.opacity = '1';
+                    }, i * 100); 
+                });
+            }
             else if (el.matches('.gallery')){
                 const logoSlider = document.querySelectorAll('.photograph');
                 logoSlider.forEach((logo, i) => {
                     setTimeout(() => {
-                        displayScrollElement(logo, "shift-up");
+                        displayScrollElement(logo, "shift-left");
                         logo.style.opacity = '1';
                     }, i * 100); 
                 });

@@ -2,9 +2,6 @@
     margin: 2rem 5rem;
 }
 
-#skills > *{
-    opacity: 0;
-}
 
 .container{
     display: flex;
@@ -15,6 +12,7 @@
 }
 
 .skill{
+    opacity: 0;
     padding: 2rem;
     border-radius: 20px;
     color: var(--main-color);
