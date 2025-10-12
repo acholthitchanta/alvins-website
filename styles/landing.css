@@ -3,7 +3,7 @@
   margin: auto;
 }
 #landing-pic {
-  width: 100vw;
+  width: 100%;
   margin: 0;
   display: block;
 }
@@ -33,22 +33,25 @@
 }
 
 @media (max-width: 500px){
+  #landing-pic {
+    height: 65vh;
+    object-fit: cover;
+    margin: 0;
+    display: block;
+  }
   .box{
     position: relative;
     width: 110vw;
-    margin-bottom: 2rem;
   }
   .box h1{
     font-size: 20vw;
     margin-top: -0.5rem;
   }
   .box h2{
+    margin-top: -0.5rem;
     margin-left: 0.5rem;
-    font-size: 6.7vw;
-    margin-bottom: 0.5rem;
+    font-size: 6.8vw;;
+    margin-bottom: 1rem;
   }
 
-  .divider{
-    display: none;
-  }
 }
