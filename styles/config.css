@@ -55,21 +55,21 @@
   0% { transform: rotate(0deg); }
   100% { transform: rotate(360deg); }
 }
-.scroll-watcher{
+.scroll-watcher {
     height: 5px;
     position: fixed;
-    top: 0;
+    height: 0;
     z-index: 1000;
-    background-color: var(--main-color);
-    width: 100%;
-    scale: 0 1;
-    transform-origin: left;
+    background-color: var(--main-darker);
+    width: 15px;
     animation: scroll-watcher linear;
     animation-timeline: scroll(y);
 }
 
-@keyframes scroll-watcher{
-    to{scale: 1 1;}
+@keyframes scroll-watcher {
+    to {
+        height: calc(100vh - 5px); 
+    }
 }
 
 *{
@@ -100,7 +100,7 @@ h1, .section-title{
 
 .divider{
     background-color: var(--main-darker);
-    height: 100px;
+    height: min(100px, 12vw);
     width: 100%;
     margin-bottom: 2rem;
 }

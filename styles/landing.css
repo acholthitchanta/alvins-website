@@ -3,7 +3,7 @@
   margin: auto;
 }
 #landing-pic {
-  width: 110vw;
+  width: 100vw;
   margin: 0;
   display: block; /* removes unwanted bottom whitespace */
 }
@@ -43,7 +43,8 @@
     margin-top: -0.5rem;
   }
   .box h2{
-    font-size: 7vw;
+    margin-left: 0.5rem;
+    font-size: 6.7vw;
     margin-bottom: 0.5rem;
   }
 

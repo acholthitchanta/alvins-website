@@ -1,6 +1,7 @@
-#contact a {
+#contact p a {
     color: var(--main-color);
     font-size: max(1.5vw, 1rem);
+    text-decoration: none;
 }
 #contact{
     align-items: flex-end;
@@ -14,8 +15,9 @@
 
 
 
-#instagram, #mail{
-filter: brightness(0) saturate(100%) invert(96%) sepia(30%) saturate(601%) hue-rotate(299deg) brightness(105%) contrast(108%);
+.logos img{
+    opacity: 1;
+    filter: brightness(0) saturate(100%) invert(96%) sepia(30%) saturate(601%) hue-rotate(299deg) brightness(105%) contrast(108%);
     width: 30px;
 }
 

@@ -67,13 +67,13 @@ const handleScrollAnimation = () => {
     scrollElements.forEach((el) => {
         if (elementInView(el,20)){
             if (el.matches('#about-me')){
-            const logoSlider = document.querySelectorAll('.animate');
-                logoSlider.forEach((logo, i) => {
-                    setTimeout(() => {
-                        displayScrollElement(logo, "shift-left");
-                        logo.style.opacity = '1';
-                    }, i * 150); 
-            });
+                const logoSlider = document.querySelectorAll('.animate');
+                    logoSlider.forEach((logo, i) => {
+                        setTimeout(() => {
+                            displayScrollElement(logo, "shift-left");
+                            logo.style.opacity = '1';
+                        }, i * 150); 
+                });
             }
             if (el.matches('#skills')) {
                 const logoSlider = document.querySelectorAll('.skill');
