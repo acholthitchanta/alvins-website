@@ -28,7 +28,7 @@
 }
 
 .box h2{
-
+    opacity: 0;
     font-size: max(0.7rem, 2vw);
 }
 
@@ -42,6 +42,7 @@
   .box{
     position: relative;
     width: 110vw;
+    margin-bottom: 2rem;
   }
   .box h1{
     font-size: 20vw;
@@ -52,6 +53,10 @@
     margin-left: 0.5rem;
     font-size: 6.8vw;;
     margin-bottom: 1rem;
+  }
+
+  .divider{
+    display:none;
   }
 
 }
