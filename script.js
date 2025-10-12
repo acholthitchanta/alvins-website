@@ -85,7 +85,7 @@ const handleScrollAnimation = () => {
                     setTimeout(() => {
                         displayScrollElement(logo, "shift-up");
                         logo.style.opacity = '1';
-                    }, i * 100); 
+                    }, i * 200); 
                 });
             }
             else if (el.matches('.gallery')){
