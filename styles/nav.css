@@ -79,8 +79,8 @@ nav > ul {
     align-items: center;
     justify-content: flex-start;
     padding: 0.8rem 0;
-    transform: translateY(-100%);
-    transition: transform 0.3s ease-in-out;
+    transform: translateY(-200%);
+    transition: transform 0.2s ease-in-out;
 
 }
 
@@ -90,7 +90,7 @@ nav > ul {
     left: 0;
     width: 100%;
     height: 100%;
-    z-index: 998; /* Below sidebar (z-index: 999) but above other content */
+    z-index: 998; 
     opacity: 0;
     visibility: hidden;
     transition: opacity 0.3s ease-in-out, visibility 0.3s ease-in-out;
