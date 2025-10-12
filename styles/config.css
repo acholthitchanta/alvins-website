@@ -73,6 +73,7 @@
 }
 
 *{
+    user-select: none;
     font-size: 18px;
     font-family: "Montserrat", Helvetica, sans-serif;
     --main-color: rgb(255, 251, 234);
