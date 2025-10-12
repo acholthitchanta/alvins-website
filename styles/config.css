@@ -91,6 +91,7 @@ p{
 }
 
 body{
+    overflow-x: hidden;
     background-color: var(--main-color);
 }
 
