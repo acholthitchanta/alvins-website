@@ -2,12 +2,14 @@ document.addEventListener('DOMContentLoaded', () => {
     const contentContainer = document.querySelector('body > :not(#loading-screen)');
     if (contentContainer) {
         contentContainer.style.display = 'none';
+        const sidebar = document.querySelector('.sidebar');
+        if (sidebar) sidebar.style.display = 'none';
     }
 
     document.body.style.overflow = 'hidden';
 
     const gallery = document.querySelector(".gallery");
-  const imageCount = 15;
+    const imageCount = 15;
 
   if (gallery){
     for (let i = 1; i <= imageCount; i++) {
@@ -41,6 +43,8 @@ window.addEventListener('load', () => {
             loadingScreen.style.display = 'none';
             contentContainer.style.display = 'block';
             document.body.style.overflowY = 'auto';
+            const sidebar = document.querySelector('.sidebar');
+            if (sidebar) sidebar.style.display = '';
         }, 500);
     }
 
